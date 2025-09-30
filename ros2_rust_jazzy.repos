@@ -30,12 +30,12 @@ repositories:
   ros2-rust/examples:
     type: git
     url: https://github.com/ros2-rust/examples.git
-    version: main
+    version: 3b5059b67071e75989fb874e811d1d4e4e30a24b
   ros2-rust/rosidl_rust:
     type: git
     url: https://github.com/ros2-rust/rosidl_rust.git
-    version: main
+    version: 0.4.7
   ros2-rust/rosidl_runtime_rs:
     type: git
     url: https://github.com/ros2-rust/rosidl_runtime_rs.git
-    version: main
+    version: v0.4.2
